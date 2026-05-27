@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>贪吃蛇 Demo</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main class="app">
+    <section class="game-panel" aria-label="贪吃蛇游戏">
+      <header class="topbar">
+        <div>
+          <p class="label">SNAKE</p>
+          <h1>贪吃蛇</h1>
+        </div>
+        <div class="scoreboard" aria-label="分数">
+          <span>分数</span>
+          <strong id="score">0</strong>
+        </div>
+      </header>
+
+      <div class="canvas-wrap">
+        <canvas id="game" width="480" height="480" aria-label="游戏区域"></canvas>
+        <div id="overlay" class="overlay">
+          <strong>按空格开始</strong>
+          <span>方向键 / WASD 控制移动</span>
+        </div>
+      </div>
+
+      <footer class="controls">
+        <button id="startBtn" type="button">开始</button>
+        <button id="pauseBtn" type="button">暂停</button>
+        <button id="restartBtn" type="button">重开</button>
+      </footer>
+    </section>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
